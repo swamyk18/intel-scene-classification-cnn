@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+intel/
+Intell_image_classification.v1i.folder
